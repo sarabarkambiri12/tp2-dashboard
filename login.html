@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Connexion à l'espace étudiant">
+  <title>Connexion - Suivi des étudiants</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/validation.js" defer></script>
+</head>
+<body class="auth-page">
+  <main class="auth-card">
+    <a class="brand brand-auth" href="login.html"><span class="brand-mark">S</span><span>Suivi<span class="brand-light">Étudiant</span></span></a>
+    <p class="eyebrow">ESPACE ÉTUDIANT</p>
+    <h1>Connexion</h1>
+    <p class="auth-description">Connectez-vous à votre espace étudiant.</p>
+
+    <form id="connexion" novalidate>
+      <div class="form-group">
+        <label for="email">E-mail</label>
+        <input id="email" name="email" type="email" autocomplete="email" placeholder="exemple@email.com" required>
+        <small class="erreur" id="err-email"></small>
+      </div>
+      <div class="form-group">
+        <label for="password">Mot de passe</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Votre mot de passe" required>
+        <small class="erreur" id="err-password"></small>
+      </div>
+      <button class="btn btn-primary btn-full" type="submit">Se connecter</button>
+    </form>
+    <p class="auth-switch">Pas encore de compte ? <a href="register.html">S'inscrire</a></p>
+  </main>
+  <footer class="auth-footer">© 2026 · Suivi des étudiants</footer>
+</body>
+</html>

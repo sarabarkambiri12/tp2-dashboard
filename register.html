@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Créer un compte étudiant">
+  <title>Inscription - Suivi des étudiants</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/validation.js" defer></script>
+</head>
+<body class="auth-page">
+  <main class="auth-card">
+    <a class="brand brand-auth" href="login.html"><span class="brand-mark">S</span><span>Suivi<span class="brand-light">Étudiant</span></span></a>
+    <p class="eyebrow">REJOIGNEZ-NOUS</p>
+    <h1>Inscription</h1>
+    <p class="auth-description">Créez votre compte étudiant.</p>
+
+    <form id="inscription" novalidate>
+      <div class="form-group">
+        <label for="nom">Nom complet</label>
+        <input id="nom" name="nom" type="text" autocomplete="name" placeholder="Votre nom" required>
+        <small class="erreur" id="err-nom"></small>
+      </div>
+      <div class="form-group">
+        <label for="email">E-mail</label>
+        <input id="email" name="email" type="email" autocomplete="email" placeholder="exemple@email.com" required>
+        <small class="erreur" id="err-email"></small>
+      </div>
+      <div class="form-group">
+        <label for="password">Mot de passe</label>
+        <input id="password" name="password" type="password" autocomplete="new-password" minlength="8" placeholder="8 caractères minimum" required>
+        <small class="erreur" id="err-password"></small>
+      </div>
+      <div class="form-group">
+        <label for="confirmation">Confirmer le mot de passe</label>
+        <input id="confirmation" name="confirmation" type="password" autocomplete="new-password" placeholder="Répétez le mot de passe" required>
+        <small class="erreur" id="err-confirmation"></small>
+      </div>
+      <button class="btn btn-primary btn-full" type="submit">S'inscrire</button>
+    </form>
+    <p class="auth-switch">Déjà inscrit ? <a href="login.html">Se connecter</a></p>
+  </main>
+  <footer class="auth-footer">© 2026 · Suivi des étudiants</footer>
+</body>
+</html>
